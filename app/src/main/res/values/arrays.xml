@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="search_engines_labels">
+        <item>DuckDuckGo (privacidad)</item>
+        <item>Google</item>
+        <item>Brave Search</item>
+        <item>Bing</item>
+    </string-array>
+    <string-array name="search_engines_values">
+        <item>duckduckgo</item>
+        <item>google</item>
+        <item>brave</item>
+        <item>bing</item>
+    </string-array>
+
+    <string-array name="dns_providers_labels">
+        <item>Cloudflare (1.1.1.1)</item>
+        <item>Google (8.8.8.8)</item>
+        <item>Quad9 (9.9.9.9)</item>
+        <item>NextDNS (personalizado)</item>
+    </string-array>
+    <string-array name="dns_providers_values">
+        <item>cloudflare</item>
+        <item>google</item>
+        <item>quad9</item>
+        <item>nextdns</item>
+    </string-array>
+</resources>

@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">LightBrowser</string>
+    <string name="settings_title">Configuración</string>
+    <string name="home_url_default">https://duckduckgo.com</string>
+    <string name="search_hint">Buscar o escribir URL</string>
+</resources>

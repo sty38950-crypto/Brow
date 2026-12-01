@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_back"
+        android:icon="@drawable/ic_arrow_back"
+        android:title="Atrás"
+        android:enabled="false" />
+    <item
+        android:id="@+id/nav_forward"
+        android:icon="@drawable/ic_arrow_forward"
+        android:title="Adelante"
+        android:enabled="false" />
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Inicio" />
+    <item
+        android:id="@+id/nav_menu"
+        android:icon="@drawable/ic_menu"
+        android:title="Menú" />
+</menu>

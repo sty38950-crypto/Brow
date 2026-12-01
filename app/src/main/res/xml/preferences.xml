@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="General">
+
+        <EditTextPreference
+            android:key="home_url"
+            android:title="Página de inicio"
+            android:summary="URL que se carga al abrir el navegador"
+            android:dialogTitle="Página de inicio"
+            android:inputType="textUri" />
+
+        <ListPreference
+            android:key="search_engine"
+            android:title="Motor de búsqueda"
+            android:summary="Motor usado para búsquedas desde la barra de direcciones"
+            android:dialogTitle="Seleccionar motor"
+            android:entries="@array/search_engines_labels"
+            android:entryValues="@array/search_engines_values"
+            android:defaultValue="duckduckgo" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Bloqueo de anuncios y rastreadores">
+
+        <SwitchPreferenceCompat
+            android:key="block_ads"
+            android:title="Bloquear anuncios"
+            android:summary="Bloquea dominios de publicidad conocidos (EasyList)"
+            android:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="block_trackers"
+            android:title="Bloquear rastreadores"
+            android:summary="Bloquea dominios de tracking y analíticas (EasyPrivacy)"
+            android:defaultValue="true" />
+
+        <Preference
+            android:key="blocklist_stats"
+            android:title="Estadísticas de listas"
+            android:summary="Ver cantidad de dominios y filtros cargados" />
+
+        <Preference
+            android:key="update_blocklists"
+            android:title="Actualizar listas ahora"
+            android:summary="Descargar listas más recientes de EasyList/EasyPrivacy" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Privacidad y red">
+
+        <SwitchPreferenceCompat
+            android:key="dns_over_https"
+            android:title="DNS sobre HTTPS (DoH)"
+            android:summary="Cifrar consultas DNS (requiere reinicio)"
+            android:defaultValue="false" />
+
+        <ListPreference
+            android:key="dns_provider"
+            android:title="Proveedor DoH"
+            android:summary="Seleccionar proveedor de DNS cifrado"
+            android:dialogTitle="Proveedor DNS"
+            android:entries="@array/dns_providers_labels"
+            android:entryValues="@array/dns_providers_values"
+            android:defaultValue="cloudflare" />
+
+        <SwitchPreferenceCompat
+            android:key="third_party_cookies"
+            android:title="Permitir cookies de terceros"
+            android:summary="Desactivado por privacidad (recomendado)"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Comportamiento">
+
+        <SwitchPreferenceCompat
+            android:key="desktop_mode"
+            android:title="Modo escritorio"
+            android:summary="Solicitar versión de escritorio de los sitios"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="javascript_enabled"
+            android:title="JavaScript habilitado"
+            android:summary="Desactivar puede romper muchos sitios"
+            android:defaultValue="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Acerca de">
+
+        <Preference
+            android:key="about"
+            android:title="Acerca de LightBrowser"
+            android:summary="Versión 1.0 - Navegador ligero con bloqueo integrado" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
